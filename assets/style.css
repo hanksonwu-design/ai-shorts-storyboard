@@ -18,7 +18,10 @@ footer{color:var(--muted);font-size:14px;text-align:center;padding:32px 16px 48p
 .index{max-width:1280px;margin:0 auto;padding:40px 20px 0}
 .sitehead h1{font-size:34px;letter-spacing:.04em}
 .sitehead p{color:var(--muted);max-width:46em;margin:10px 0 0}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px;margin-top:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px;margin-top:18px}
+.group{margin-top:36px}
+.group>h2{font-size:22px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+.groupnote{color:var(--muted);font-size:14px;margin:10px 0 0;max-width:60em}
 .card{display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;color:inherit;transition:transform .15s,border-color .15s}
 .card:hover{transform:translateY(-3px);border-color:var(--accent);text-decoration:none}
 .cover{position:relative;aspect-ratio:16/9;background:#000}
